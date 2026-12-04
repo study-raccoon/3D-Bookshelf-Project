@@ -10,7 +10,7 @@
 
 ## 🔗 실행 방법
 
-- 도메인 주소 : 3d-book.junsungbaegood.workers.dev
+- 도메인 주소 : https://3d-book.junsungbaegood.workers.dev/
 
 위 주소를 크롬, 엣지 같은 브라우저로 열면 바로 사용할 수 있습니다. 설치는 필요 없습니다.
 
